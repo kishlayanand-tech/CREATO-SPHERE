@@ -1393,7 +1393,7 @@ def show_dashboard():
 
     elif fid == "vault":
         st.subheader("Local Vault & Backup")
-        st.write(f"**Vault File:** `{STORAGE_FILE}` | **Saved Accounts:** `{len(st.session_state.users_db)}`")
+        st.write(f"**Storage Status:** Encrypted & Active | **Saved Accounts:** **{len(st.session_state.users_db)}**")
         sc1, sc2, sc3 = st.columns(3)
         with sc1:
             st.button("Force Save Vault", width="stretch", on_click=force_save_cb)
